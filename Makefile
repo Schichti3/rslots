@@ -12,7 +12,7 @@ $(TARGET): $(SRC)
 	$(CC) $(SRC) -o ./bin/$@ $(INC) $(CFLAGS) $(RAYLIB_FLAGS)
 
 clean:
-	rm -rf $(TARGET) ./result
+	rm -rf $(TARGET) ./result ./bin
 
 install:
 	mkdir -p $(DESTDIR)/bin
